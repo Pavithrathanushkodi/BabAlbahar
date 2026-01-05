@@ -1,0 +1,8 @@
+
+{
+  "name": "Bab Al Bahar Real Estate & Business Services",
+  "description": "A comprehensive portal for Real Estate and PRO services in Dubai, offering residential/commercial property solutions and immigration services including visa processing and business setup.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
